@@ -1,0 +1,5 @@
+name: "ai_video_from_scratch"
+title: "AI動画ゼロ制作"
+description: "実写素材を使わず、台本・AI生成クリップ/静止画・TTSナレーション・自作BGM・字幕・編集まで一から動画を完成させる制作手順。都市伝説など実写が存在しない題材で使う。"
+category: "Work and knowledge"
+include_in_prompt: true
